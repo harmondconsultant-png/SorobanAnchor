@@ -19,6 +19,8 @@ try:
 except ImportError:
     try:
         import tomllib
+import utils.transport
+import utils.session
     except ImportError:
         tomllib = None
 
